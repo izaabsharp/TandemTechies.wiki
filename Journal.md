@@ -1,3 +1,4 @@
 * 16 Oct 2015: Worked on the proposal and the wiki (3 hours)
 * 22 Oct 2015: Worked on the design concept and the wiki (3 hours)
+* 24 Oct 2015: Stubbed out methods for the collectibles and the score (2.5 hours)
 
