@@ -3,3 +3,5 @@
 * **Saturday, 24 Oct 2015:** Stubbed out methods for the collectibles and the score _(2.5 hours)_
 * **Sunday, 25 Oct 2015:** Tried to connect classes, but need team input on how they will do things. _(3 hours)_
 * **Tuesday, 27 Oct 2015:** Updated everything. Continued to work on scoring. PoC close to ready. _(1.5 hours)_
+* **Friday, 30 Oct 2015:** Got score to increment and display, but it is not displaying quite right yet. _(2 hours)_
+* **Sunday, 1 Nov 2015:** Got score to display correctly and cleaned up code. _(1 hour)_
