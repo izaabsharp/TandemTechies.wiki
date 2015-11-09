@@ -5,3 +5,5 @@
 * **Tuesday, 27 Oct 2015:** Updated everything. Continued to work on scoring. PoC close to ready. _(1.5 hours)_
 * **Friday, 30 Oct 2015:** Got score to increment and display, but it is not displaying quite right yet. _(2 hours)_
 * **Sunday, 1 Nov 2015:** Got score to display correctly and cleaned up code. _(1 hour)_
+* **Thursday, 5 Nov 2015:** Continued to work on scores. _(1 hour)_
+* **Sunday, 8 Nov 2015:** Set up ui for score display and worked on sound. _(3 hours)_
