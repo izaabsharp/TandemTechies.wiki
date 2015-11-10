@@ -7,3 +7,4 @@
 * **Sunday, 1 Nov 2015:** Got score to display correctly and cleaned up code. _(1 hour)_
 * **Thursday, 5 Nov 2015:** Continued to work on scores. _(1 hour)_
 * **Sunday, 8 Nov 2015:** Set up ui for score display and worked on sound. _(3 hours)_
+* **Monday, 9 Nov 2015:** Worked more on score display, but could not get it to work. Helped with the final push for beta version. _(3 hours)_
